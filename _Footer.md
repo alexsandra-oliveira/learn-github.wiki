@@ -16,32 +16,32 @@ Em transição de carreira para o mercado de tecnologia, que é minha área de f
                                                                                          
 ### _**EXPERIÊNCIA PROFISSIONAL**_
 
-Operadora de Telemarketing (04/05/2020 a 01/08/2020)
+* Operadora de Telemarketing (04/05/2020 a 01/08/2020)
 PROVIDER SOLUÇÕES TECNOLÓGICAS 
-Serviço de ouvidoria de teleatendimento ao cliente do INSS através do 135)
+Serviço de ouvidoria de teleatendimento ao cliente do INSS através do 135
 
-Operadora de caixa (01/02/2017 a 23/04/2019)
-VAREJÃO NOVA ESPERANÇA 
-Operava o caixa do supermercado e o atendimento ao cliente.
+* Operadora de caixa (01/02/2017 a 23/04/2019)
+ VAREJÃO NOVA ESPERANÇA 
+ Operava o caixa do supermercado e o atendimento ao cliente.
 
-Operadora de Telemarketing (16/04/2010 a 02/10/2012)
+* Operadora de Telemarketing (16/04/2010 a 02/10/2012)
 GRUPO PROVIDER SOLUÇÕES TECNOLÓGICAS 
 Atuação em vendas de cartões de crédito e teleatendimento ao cliente.
 
-Sup. Qualidade, Encarregado de Produção, Modelagem (28/03/2003 a 10/02/2004)     
+* Sup. Qualidade, Encarregado de Produção, Modelagem (28/03/2003 a 10/02/2004)     
 R.B SANTOS VESTUÁRIO – ACTO
 Atuação na supervisão da qualidade das peças, na produção da confecção, além de operar o sistema Audaces Vestuário.
 
-Costureira Industrial (03/11/1997 a 03/03/2000)
+* Costureira Industrial (03/11/1997 a 03/03/2000)
 FIBRASIL TÊXTIL S/A
 Costura em geral com malha de algodão.
 
 ### **_FORMAÇÃO ACADÊMICA_**
 
-Bacharel em Sistema de Informação (02/2011 a 06/2015)
+* Bacharel em Sistema de Informação (02/2011 a 06/2015)
 UNINABUCO
 
-Técnico em Vestuário (08/2000 a 12/2002)
+* Técnico em Vestuário (08/2000 a 12/2002)
 SENAI CERTTEX
 
 ### **_HABILIDADES TÉCNICAS_**
@@ -54,35 +54,35 @@ Espanhol básico.
  
 ### **_CURSOS EXTRACURRICULARES_**
 
-Fundamentos de Engenharia de Dados (09/2023 a 09/23)
+* Fundamentos de Engenharia de Dados (09/2023 a 09/23)
 DATA SCIENCE ACADEMY
 
-Big Data Fundamentos 3.0 (07/2023 a 07/23)
+* Big Data Fundamentos 3.0 (07/2023 a 07/23)
 DATA SCIENCE ACADEMY
 
-Microsoft Power BI Para Business Intelligence e Data Science (06/2023 a 07/23)
+* Microsoft Power BI Para Business Intelligence e Data Science (06/2023 a 07/23)
 DATA SCIENCE ACADEMY
 
-Fund. de Linguagem Python para Análise de Dados e Data Science (05/2023 a 06/23)
+* Fund. de Linguagem Python para Análise de Dados e Data Science (05/2023 a 06/23)
 DATA SCIENCE ACADEMY
 
-Bootcamp Data Analytics (12/2022 a 05/23)
+* Bootcamp Data Analytics (12/2022 a 05/23)
 WOMAKERSCODE, PORTO DIGITAL E PROGRAMA M.I.N.A.S
                             
-Bootcamp Ciências de Dados Unimed-BH (09/2022 a 11/22)
+* Bootcamp Ciências de Dados Unimed-BH (09/2022 a 11/22)
 DIGITAL INNOVATION ONE
                                
-Bootcamp GFT Start Woman Java (04/2022 a 05/22)
+* Bootcamp GFT Start Woman Java (04/2022 a 05/22)
 DIGITAL INNOVATION ONE                                 
                                                                                                                                                                         
-Bootcamp Code Anywhere.NET (07/2021 a 11/21)
+* Bootcamp Code Anywhere.NET (07/2021 a 11/21)
 DIGITAL INNOVATION ONE
 
-Python para Data Science e Machine Learning (05/2021 a 06/21)              
+* Python para Data Science e Machine Learning (05/2021 a 06/21)              
 UDEMY         
 
-Bootcamp Code Anywhere (04/2021 a 06/21)
+* Bootcamp Code Anywhere (04/2021 a 06/21)
 DIGITAL INNOVATION ONE      
 
-Introdução a Data Science (04/2021 a 04/21)
+* Introdução a Data Science (04/2021 a 04/21)
 WOMAKERSCODE
